@@ -17,9 +17,9 @@ We are a team from Switzerland. We run game servers and build web apps, bots and
 ## 🎮 What we do
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OpenEyeGames/.github/main/profile/card-games.svg" width="260" alt="Game Servers: We run multiplayer servers and write our own plugins to add features that fit our community." />
-  <img src="https://raw.githubusercontent.com/OpenEyeGames/.github/main/profile/card-web.svg" width="260" alt="Web Apps and APIs: From websites to admin dashboards, we build the frontend, the backend and the database behind it." />
-  <img src="https://raw.githubusercontent.com/OpenEyeGames/.github/main/profile/card-bots.svg" width="260" alt="Bots and Tools: Discord bots and small tools that connect our systems and take care of repetitive work." />
+  <img src="https://raw.githubusercontent.com/OpenEyeGames/.github/profile/card-games.svg" width="260" alt="Game Servers: We run multiplayer servers and write our own plugins to add features that fit our community." />
+  <img src="https://raw.githubusercontent.com/OpenEyeGames/.github/profile/card-web.svg" width="260" alt="Web Apps and APIs: From websites to admin dashboards, we build the frontend, the backend and the database behind it." />
+  <img src="https://raw.githubusercontent.com/OpenEyeGames/.github/profile/card-bots.svg" width="260" alt="Bots and Tools: Discord bots and small tools that connect our systems and take care of repetitive work." />
 </p>
 
 ## 🚀 Languages and tools
